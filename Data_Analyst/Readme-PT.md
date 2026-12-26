@@ -1,6 +1,6 @@
 # 📊 Projectos de Análise de Dados
 
-Read in [🇬🇧 English](./README.md)
+Read in [🇬🇧 English](./Readme.md)
 
 ## 👨‍💻 Sobre Mim
 
