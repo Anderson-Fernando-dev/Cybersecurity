@@ -22,31 +22,17 @@ This repository showcases my data analysis projects, practical exercises, and co
 - **Visualization:** Data Visualization and Reporting
 - **Tools:** Excel, Jupyter Notebook, VS Code, Git, GitHub
 
-## 📈 Data Analytics Projects
+## 📈 Learning Excel
 
-### 01. Project Name
+### 01.  Excel lessons
 
-![Project Screenshot](./assets/project-01.png)
+![Project Screenshot](./imgs/Excel_log.jpg)
 
-Brief description of the project, explaining the dataset, analytical approach, objectives, and key insights obtained.
+**Technologies:** Knowing Excel
 
-**Technologies:** Python · Pandas · Matplotlib
-
-- 📊 [View Analysis](PROJECT_URL)
-- 💻 [Source Code](GITHUB_REPOSITORY_URL)
-
----
-
-### 02. Project Name
-
-![Project Screenshot](./assets/project-02.png)
-
-Brief description of the project, highlighting the data exploration process, analysis techniques, and relevant findings.
-
-**Technologies:** SQL · MySQL · Excel
-
-- 📊 [View Analysis](PROJECT_URL)
-- 💻 [Source Code](GITHUB_REPOSITORY_URL)
+- [Lab-Basic Concepts](PROJECT_URL)
+- [Lab-Importing Data to Excel](GITHUB_REPOSITORY_URL)
+- [Lab-Practice of Excel](GITHUB_REPOSITORY_URL)
 
 ---
 

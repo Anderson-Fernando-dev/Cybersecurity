@@ -22,31 +22,17 @@ Este repositório reúne os meus projectos de análise de dados, exercícios pr�
 - **Visualização:** Visualização de Dados e Relatórios
 - **Ferramentas:** Excel, Jupyter Notebook, VS Code, Git, GitHub
 
-## 📈 Projectos de Análise de Dados
+## 📈 Aprendendo Excel
 
-### 01. Nome do Projecto
+### 01. Lições de Excel
 
-![Captura de ecrã do projecto](./assets/project-01.png)
+![Captura de ecrã do projecto](./imgs/Excel_log.jpg)
 
-Breve descrição do projecto, apresentando o conjunto de dados utilizado, a abordagem analítica, os objectivos e os principais resultados obtidos.
+**Tecnologias:** Conhecendo o Excel
 
-**Tecnologias:** Python · Pandas · Matplotlib
-
-- 📊 [Visualizar Análise](PROJECT_URL)
-- 💻 [Código-Fonte](GITHUB_REPOSITORY_URL)
-
----
-
-### 02. Nome do Projecto
-
-![Captura de ecrã do projecto](./assets/project-02.png)
-
-Breve descrição do projecto, destacando o processo de exploração dos dados, as técnicas de análise utilizadas e os resultados relevantes.
-
-**Tecnologias:** SQL · MySQL · Excel
-
-- 📊 [Visualizar Análise](PROJECT_URL)
-- 💻 [Código-Fonte](GITHUB_REPOSITORY_URL)
+- [Lab-Conceitos Basicos](PROJECT_URL)
+- [Lab-Importando Dados para o Excel](GITHUB_REPOSITORY_URL)
+- [Lab-Prática de Excel](GITHUB_REPOSITORY_URL)
 
 ---
 
