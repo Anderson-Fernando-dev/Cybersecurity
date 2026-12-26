@@ -1,6 +1,6 @@
 # 🛡️ SOC e Operações de Cibersegurança
 
-Read in [🇬🇧 English](./Readme.md)
+Read in [🇬🇧 English](./README.md)
 
 ## 👨‍💻 Sobre Mim
 

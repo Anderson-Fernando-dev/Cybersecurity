@@ -1,6 +1,6 @@
 # 🌐 Projectos de Redes e Segurança de Redes
 
-Read in [🇬🇧 English](./Readme.md)
+Read in [🇬🇧 English](./README.md)
 
 ## 👨‍💻 Sobre Mim
 

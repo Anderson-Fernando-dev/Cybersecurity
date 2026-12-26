@@ -1,6 +1,6 @@
 # 🌐 Projectos de Desenvolvimento Web
 
-Read in [🇬🇧 English](./Readme.md)
+Read in [🇬🇧 English](./README.md)
 
 ## 👨‍💻 Sobre Mim
 

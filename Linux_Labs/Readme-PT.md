@@ -1,6 +1,6 @@
 # 🐧 Administração Linux e Projectos
 
-Read in [🇬🇧 English](./Readme.md)
+Read in [🇬🇧 English](./README.md)
 
 ## 👨‍💻 Sobre Mim
 
