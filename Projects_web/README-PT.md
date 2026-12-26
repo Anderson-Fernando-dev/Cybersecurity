@@ -23,7 +23,7 @@ Este repositório reúne os meus projectos de desenvolvimento web, competências
 
 ### 01. Nome do Projecto
 
-![Captura de ecrã do projecto](./img/crischaka.png)
+![Captura de ecrã do projecto](./img/crischaka.jpg)
 
 Breve descrição do projecto, da sua finalidade, principais funcionalidades e do problema que procura resolver.
 
@@ -36,7 +36,7 @@ Breve descrição do projecto, da sua finalidade, principais funcionalidades e d
 
 ### 02.Portifólio Profissional
 
-![Captura de ecrã do projecto](./img/AfCave.png)
+![Captura de ecrã do projecto](./img/AfCave.jpg)
 
 Breve descrição do projecto e das suas principais funcionalidades.
 
@@ -48,7 +48,7 @@ Breve descrição do projecto e das suas principais funcionalidades.
 ---
 ### 03. EasyPay
 
-![Captura de ecrã do projecto](./img/easyPay.png)
+![Captura de ecrã do projecto](./img/easyPay.jpg)
 
 Breve descrição do projecto e das suas principais funcionalidades.
 

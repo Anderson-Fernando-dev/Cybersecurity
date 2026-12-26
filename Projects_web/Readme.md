@@ -23,7 +23,7 @@ This repository showcases my web development projects, technical skills, and con
 
 ### 01. Crischaka
 
-![Project Screenshot](./img/crischaka.png)
+![Project Screenshot](./img/crischaka.jpg)
 
 Brief description of the project, its purpose, main features, and the problem it aims to solve.
 
@@ -37,7 +37,7 @@ Brief description of the project, its purpose, main features, and the problem it
 ### 02. Professional portfolio
 
 
-![Project Screenshot](./img/AfCave.png)
+![Project Screenshot](./img/AfCave.jpg)
 
 Brief description of the project and its main functionalities.
 
@@ -51,7 +51,7 @@ Brief description of the project and its main functionalities.
 ### 03. EasyPay
 
 
-![Project Screenshot](./img/easyPay.png)
+![Project Screenshot](./img/easyPay.jpg)
 
 Brief description of the project and its main functionalities.
 
