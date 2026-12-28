@@ -26,7 +26,7 @@ This repository showcases my data analysis projects, practical exercises, and co
 
 ### 01.  Excel lessons
 
-![Project Screenshot](./imgs/Excel_log.jpg)
+![Project Screenshot](./imgs/excel.jpg)
 
 **Technologies:** Knowing Excel
 
