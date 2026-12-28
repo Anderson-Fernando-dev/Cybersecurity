@@ -23,7 +23,7 @@ Este repositório reúne os meus projectos de desenvolvimento web, competências
 
 ### 01. Nome do Projecto
 
-![Captura de ecrã do projecto](./img/cris.jpg)
+![Captura de ecrã do projecto](https://raw.githubusercontent.com/Anderson-Fernando-dev/Cybersecurity/refs/heads/main/Projects_web/img/cris.jpg)
 
 Desenvolvimento de website para uma unidade de alojamento. 
 Implementação da interface Web e organização da informação disponibilizada aos 
@@ -38,7 +38,7 @@ utilizadores.
 
 ### 02.Portifólio Profissional
 
-![Captura de ecrã do projecto](./img/cave.jpg)
+![Captura de ecrã do projecto](https://raw.githubusercontent.com/Anderson-Fernando-dev/Cybersecurity/refs/heads/main/Projects_web/img/cave.jpg)
 
 Desenvolvimento de websites para profissionais interessados em apresentar a sua 
 experiência, competências e projetos. 
@@ -52,7 +52,7 @@ Criação de interfaces orientadas à apresentação clara de informação profi
 ---
 ### 03. EasyPay
 
-![Captura de ecrã do projecto](./img/easypay.jpg)
+![Captura de ecrã do projecto](https://raw.githubusercontent.com/Anderson-Fernando-dev/Cybersecurity/refs/heads/main/Projects_web/img/easyPay.jpg)
 
 
 

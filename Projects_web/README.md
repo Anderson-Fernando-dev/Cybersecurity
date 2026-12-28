@@ -23,7 +23,7 @@ This repository showcases my web development projects, technical skills, and con
 
 ### 01. Crischaka
 
-![Project Screenshot](./img/crischaka.jpg)
+![Project Screenshot](https://raw.githubusercontent.com/Anderson-Fernando-dev/Cybersecurity/refs/heads/main/Projects_web/img/cris.jpg)
 
 Website development for a hosting unit. 
 Implementation of the web interface and organization of information made available to 
@@ -39,7 +39,7 @@ users.
 ### 02. Professional portfolio
 
 
-![Project Screenshot](./img/AfCave.jpg)
+![Project Screenshot](https://raw.githubusercontent.com/Anderson-Fernando-dev/Cybersecurity/refs/heads/main/Projects_web/img/cave.jpg)
 
 Development of websites for professionals interested in presenting their 
 experience, skills and projects. 
@@ -55,7 +55,7 @@ Creation of interfaces aimed at the clear presentation of professional informati
 ### 03. EasyPay
 
 
-![Project Screenshot](./img/easyPay.jpg)
+![Project Screenshot](https://raw.githubusercontent.com/Anderson-Fernando-dev/Cybersecurity/refs/heads/main/Projects_web/img/easyPay.jpg)
 
 
 **Technologies:** Java · Spring Boot · MySQL .Angular js .BootStrap

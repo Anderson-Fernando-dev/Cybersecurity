@@ -26,7 +26,7 @@ This repository showcases my data analysis projects, practical exercises, and co
 
 ### 01.  Excel lessons
 
-![Project Screenshot](./imgs/excel.jpg)
+![Project Screenshot](https://raw.githubusercontent.com/Anderson-Fernando-dev/Cybersecurity/refs/heads/main/Data_Analyst/imgs/excel.jpg)
 
 **Technologies:** Knowing Excel
 

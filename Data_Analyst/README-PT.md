@@ -26,7 +26,7 @@ Este repositório reúne os meus projectos de análise de dados, exercícios pr�
 
 ### 01. Lições de Excel
 
-![Captura de ecrã do projecto](./imgs/excel.jpg)
+![Captura de ecrã do projecto](https://raw.githubusercontent.com/Anderson-Fernando-dev/Cybersecurity/refs/heads/main/Data_Analyst/imgs/excel.jpg)
 
 **Tecnologias:** Conhecendo o Excel
 
