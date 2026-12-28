@@ -25,30 +25,7 @@ Este repositório reúne os meus exercícios, projectos práticos, tarefas de ad
 
 ## 🚀 Projectos Linux e Laboratórios Práticos
 
-### 01. Nome do Projecto
-
-![Captura de ecrã do projecto](./assets/project-01.png)
-
-Breve descrição do projecto ou laboratório, apresentando os objectivos, comandos, configurações e resultados práticos.
-
-**Tecnologias:** Linux · Bash · Terminal
-
-- 📄 [Documentação](PROJECT_URL)
-- 💻 [Código-Fonte](GITHUB_REPOSITORY_URL)
-
----
-
-### 02. Nome do Projecto
-
-![Captura de ecrã do projecto](./assets/project-02.png)
-
-Breve descrição do exercício de administração de sistemas, destacando as configurações realizadas e as competências demonstradas.
-
-**Tecnologias:** Linux · Bash · Administração de Sistemas
-
-- 📄 [Documentação](PROJECT_URL)
-- 💻 [Código-Fonte](GITHUB_REPOSITORY_URL)
-
+## 01. Os projectos serão carregados brevemente
 ---
 
 ## 🔐 Linux e Cibersegurança

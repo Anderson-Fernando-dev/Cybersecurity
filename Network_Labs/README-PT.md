@@ -24,31 +24,7 @@ Este repositório reúne os meus projectos, laboratórios práticos, configuraç
 
 ## 🚀 Projectos e Laboratórios de Redes
 
-### 01. Nome do Projecto
-
-![Captura de ecrã do laboratório](./assets/project-01.png)
-
-Breve descrição do laboratório, incluindo os objectivos, topologia, configurações, protocolos utilizados e resultados práticos.
-
-**Tecnologias:** Cisco Packet Tracer · IPv4 · Routing
-
-- 📄 [Documentação](PROJECT_URL)
-- 💻 [Ficheiros do Projecto](GITHUB_REPOSITORY_URL)
-
----
-
-### 02. Nome do Projecto
-
-![Captura de ecrã do laboratório](./assets/project-02.png)
-
-Breve descrição do projecto, destacando a configuração da rede, testes de conectividade, resolução de problemas e conceitos aplicados.
-
-**Tecnologias:** TCP/IP · VLANs · Switching
-
-- 📄 [Documentação](PROJECT_URL)
-- 💻 [Ficheiros do Projecto](GITHUB_REPOSITORY_URL)
-
----
+## 01. Os projectos serão carregados brevemente
 
 ## 🔐 Segurança de Redes
 

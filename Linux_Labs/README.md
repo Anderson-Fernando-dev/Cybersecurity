@@ -25,29 +25,7 @@ This repository showcases my Linux exercises, practical projects, administration
 
 ## 🚀 Linux Projects & Practical Labs
 
-### 01. Project Name
-
-![Project Screenshot](./assets/project-01.png)
-
-Brief description of the project or lab, explaining its objectives, commands, configurations, and practical results.
-
-**Technologies:** Linux · Bash · Terminal
-
-- 📄 [View Documentation](PROJECT_URL)
-- 💻 [Source Code](GITHUB_REPOSITORY_URL)
-
----
-
-### 02. Project Name
-
-![Project Screenshot](./assets/project-02.png)
-
-Brief description of the system administration exercise, highlighting the configurations and skills demonstrated.
-
-**Technologies:** Linux · Bash · System Administration
-
-- 📄 [View Documentation](PROJECT_URL)
-- 💻 [Source Code](GITHUB_REPOSITORY_URL)
+## Projects will be uploaded soon
 
 ---
 

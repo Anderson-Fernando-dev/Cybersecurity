@@ -24,29 +24,7 @@ This repository showcases my networking projects, practical labs, configurations
 
 ## 🚀 Networking Projects & Labs
 
-### 01. Project Name
-
-![Network Lab Screenshot](./assets/project-01.png)
-
-Brief description of the networking lab, including its objectives, topology, configurations, protocols, and practical results.
-
-**Technologies:** Cisco Packet Tracer · IPv4 · Routing
-
-- 📄 [View Documentation](PROJECT_URL)
-- 💻 [Source Files](GITHUB_REPOSITORY_URL)
-
----
-
-### 02. Project Name
-
-![Network Lab Screenshot](./assets/project-02.png)
-
-Brief description of the project, highlighting network configuration, connectivity testing, troubleshooting, and the concepts applied.
-
-**Technologies:** TCP/IP · VLANs · Switching
-
-- 📄 [View Documentation](PROJECT_URL)
-- 💻 [Source Files](GITHUB_REPOSITORY_URL)
+## Projects will be uploaded soon
 
 ---
 
