@@ -25,7 +25,9 @@ Este repositório reúne os meus projectos de desenvolvimento web, competências
 
 ![Captura de ecrã do projecto](./img/crischaka.jpg)
 
-Breve descrição do projecto, da sua finalidade, principais funcionalidades e do problema que procura resolver.
+Desenvolvimento de website para uma unidade de alojamento. 
+Implementação da interface Web e organização da informação disponibilizada aos 
+utilizadores. 
 
 **Tecnologias:** Angular · TypeScript · Tailwind CSS
 
@@ -38,7 +40,9 @@ Breve descrição do projecto, da sua finalidade, principais funcionalidades e d
 
 ![Captura de ecrã do projecto](./img/AfCave.jpg)
 
-Breve descrição do projecto e das suas principais funcionalidades.
+Desenvolvimento de websites para profissionais interessados em apresentar a sua 
+experiência, competências e projetos. 
+Criação de interfaces orientadas à apresentação clara de informação profissional. 
 
 **Tecnologias:**  Angular · TypeScript · Tailwind CSS
 
@@ -50,7 +54,7 @@ Breve descrição do projecto e das suas principais funcionalidades.
 
 ![Captura de ecrã do projecto](./img/easyPay.jpg)
 
-Breve descrição do projecto e das suas principais funcionalidades.
+
 
 **Tecnologias:** Java · Spring Boot · MySQL .Angular .Bootstrap
 

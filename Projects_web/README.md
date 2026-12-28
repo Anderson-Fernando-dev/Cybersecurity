@@ -25,7 +25,9 @@ This repository showcases my web development projects, technical skills, and con
 
 ![Project Screenshot](./img/crischaka.jpg)
 
-Brief description of the project, its purpose, main features, and the problem it aims to solve.
+Website development for a hosting unit. 
+Implementation of the web interface and organization of information made available to 
+users. 
 
 **Technologies:** Angular · TypeScript · Tailwind CSS
 
@@ -39,7 +41,9 @@ Brief description of the project, its purpose, main features, and the problem it
 
 ![Project Screenshot](./img/AfCave.jpg)
 
-Brief description of the project and its main functionalities.
+Development of websites for professionals interested in presenting their 
+experience, skills and projects. 
+Creation of interfaces aimed at the clear presentation of professional information.
 
 **Technologies:** Angular · TypeScript · Tailwind CSS
 
@@ -53,7 +57,6 @@ Brief description of the project and its main functionalities.
 
 ![Project Screenshot](./img/easyPay.jpg)
 
-Brief description of the project and its main functionalities.
 
 **Technologies:** Java · Spring Boot · MySQL .Angular js .BootStrap
 
