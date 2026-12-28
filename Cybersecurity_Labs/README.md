@@ -25,45 +25,7 @@ This repository documents my cybersecurity labs, practical investigations, secur
 *Tools and frameworks are included as learning areas; practical experience will be documented as projects and labs are completed.*
 
 ## 🔍 SOC Labs & Cybersecurity Projects
-
-### 01. Project Name
-
-![SOC Lab Screenshot](./assets/project-01.png)
-
-Brief description of the security lab, explaining the environment, objectives, activities performed, and findings.
-
-**Technologies:** Linux · SIEM · Security Monitoring
-
-- 📄 [View Investigation](PROJECT_URL)
-- 💻 [Source Code](GITHUB_REPOSITORY_URL)
-
----
-
-### 02. Project Name
-
-![Security Analysis Screenshot](./assets/project-02.png)
-
-Brief description of the investigation, including the security events analyzed, detection approach, evidence collected, and conclusions.
-
-**Technologies:** Windows · Log Analysis · Security Events
-
-- 📄 [View Investigation](PROJECT_URL)
-- 💻 [Source Code](GITHUB_REPOSITORY_URL)
-
----
-
-### 03. Project Name
-
-![Threat Detection Screenshot](./assets/project-03.png)
-
-Brief description of the threat detection exercise, highlighting the suspicious activity, indicators investigated, and security recommendations.
-
-**Technologies:** Network Analysis · Threat Detection · MITRE ATT&CK
-
-- 📄 [View Investigation](PROJECT_URL)
-- 💻 [Source Code](GITHUB_REPOSITORY_URL)
-
----
+## Projects will be uploaded soon
 
 ## 🎯 Cybersecurity Learning Focus
 

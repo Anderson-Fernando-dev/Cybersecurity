@@ -26,44 +26,8 @@ Este repositório documenta os meus laboratórios de cibersegurança, investiga�
 
 ## 🔍 Laboratórios SOC e Projectos de Cibersegurança
 
-### 01. Nome do Projecto
+## 01. Os projectos serão carregados brevemente
 
-![Captura de ecrã do laboratório SOC](./assets/project-01.png)
-
-Breve descrição do laboratório de segurança, apresentando o ambiente utilizado, os objectivos, as actividades realizadas e os resultados obtidos.
-
-**Tecnologias:** Linux · SIEM · Monitorização de Segurança
-
-- 📄 [Ver Investigação](PROJECT_URL)
-- 💻 [Código-Fonte](GITHUB_REPOSITORY_URL)
-
----
-
-### 02. Nome do Projecto
-
-![Captura de ecrã da análise de segurança](./assets/project-02.png)
-
-Breve descrição da investigação, incluindo os eventos de segurança analisados, a abordagem de detecção, as evidências recolhidas e as conclusões.
-
-**Tecnologias:** Windows · Análise de Logs · Eventos de Segurança
-
-- 📄 [Ver Investigação](PROJECT_URL)
-- 💻 [Código-Fonte](GITHUB_REPOSITORY_URL)
-
----
-
-### 03. Nome do Projecto
-
-![Captura de ecrã da detecção de ameaças](./assets/project-03.png)
-
-Breve descrição do exercício de detecção de ameaças, destacando a actividade suspeita, os indicadores investigados e as recomendações de segurança.
-
-**Tecnologias:** Análise de Redes · Detecção de Ameaças · MITRE ATT&CK
-
-- 📄 [Ver Investigação](PROJECT_URL)
-- 💻 [Código-Fonte](GITHUB_REPOSITORY_URL)
-
----
 
 ## 🎯 Foco de Aprendizagem em Cibersegurança
 
